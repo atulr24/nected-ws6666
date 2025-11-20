@@ -13,7 +13,7 @@
   "commitId": "commit-3f128aee-ca7e-44cf-ada8-784f02cefe14",
   "status": "published",
   "lastVersion": "draft",
-  "isLive": true,
+  "isLive": false,
   "commitInfo": {
    "title": "Created at 2025-11-20 10:50:54",
    "description": "ads",
@@ -43,18 +43,6 @@
   },
   "conditions": {
    "nodes": {
-    "rule_02": {
-     "value": "",
-     "name": "Any",
-     "dataType": "jsCondition",
-     "nodeType": "jsCondition",
-     "query": "1===1",
-     "parent": "rule_01",
-     "leftNode": [
-      "rule_03"
-     ],
-     "siblingIndex": 1
-    },
     "rule_03": {
      "sourceType": "custom",
      "dataType": "jsCondition",
@@ -67,6 +55,18 @@
      "nodeType": "group",
      "children": [
       "rule_02"
+     ],
+     "siblingIndex": 1
+    },
+    "rule_02": {
+     "value": "",
+     "name": "Any",
+     "dataType": "jsCondition",
+     "nodeType": "jsCondition",
+     "query": "1===1",
+     "parent": "rule_01",
+     "leftNode": [
+      "rule_03"
      ],
      "siblingIndex": 1
     }

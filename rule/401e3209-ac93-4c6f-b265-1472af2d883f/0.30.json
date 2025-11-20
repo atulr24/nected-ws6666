@@ -1,0 +1,160 @@
+{
+ "entityType": "rule",
+ "category": "decisionTable",
+ "live": true,
+ "data": {
+  "createdAt": "2025-11-20T10:50:54.647Z",
+  "updatedAt": "2025-11-20T10:52:59.2Z",
+  "isDeleted": false,
+  "testedAt": "2025-11-20T10:52:51.77Z",
+  "publishedAt": "2025-11-20T10:52:59.194Z",
+  "entityId": "401e3209-ac93-4c6f-b265-1472af2d883f",
+  "name": "asd",
+  "commitId": "commit-7bc6960f-b6bd-43d8-b3d1-8d1cecad1301",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Forked from 0.20",
+   "description": "v3",
+   "timeStamp": "2025-11-20T10:52:59.192Z"
+  },
+  "customInput": {
+   "name": {
+    "name": "name",
+    "dataType": "string",
+    "executedValue": "da"
+   }
+  },
+  "decisionTable": {
+   "rows": {
+    "rule_01": {
+     "nextId": "g_adsNpC",
+     "isEnabled": true
+    },
+    "g_adsNpC": {
+     "nextId": "g_nIzJOa",
+     "prevId": "rule_01",
+     "isEnabled": true
+    },
+    "g_nIzJOa": {
+     "prevId": "g_adsNpC",
+     "isEnabled": true
+    }
+   },
+   "properties": {
+    "rule_03": {
+     "type": "simpleCondition"
+    }
+   },
+   "firstRow": "rule_01",
+   "firstProperty": "rule_03"
+  },
+  "action": {
+   "then": {
+    
+   },
+   "else": {
+    
+   }
+  },
+  "conditions": {
+   "nodes": {
+    "rule_01": {
+     "operator": "and",
+     "nodeType": "group",
+     "children": [
+      "rule_02"
+     ],
+     "siblingIndex": 1
+    },
+    "rule_02": {
+     "value": "",
+     "name": "Any",
+     "dataType": "jsCondition",
+     "nodeType": "jsCondition",
+     "query": "1===1",
+     "parent": "rule_01",
+     "leftNode": [
+      "rule_03"
+     ],
+     "siblingIndex": 1
+    },
+    "rule_03": {
+     "sourceType": "custom",
+     "dataType": "jsCondition",
+     "nodeType": "params",
+     "attribute": "sql",
+     "siblingIndex": 1
+    },
+    "c_YTa68w": {
+     "name": "Any",
+     "operator": "1===1",
+     "dataType": "jsCondition",
+     "nodeType": "jsCondition",
+     "query": "1===1",
+     "parent": "g_nIzJOa",
+     "leftNode": [
+      "rule_03"
+     ],
+     "siblingIndex": 1
+    },
+    "c_nYOSZF": {
+     "name": "Any",
+     "operator": "1===1",
+     "dataType": "jsCondition",
+     "nodeType": "jsCondition",
+     "query": "1===1",
+     "parent": "g_adsNpC",
+     "leftNode": [
+      "rule_03"
+     ],
+     "siblingIndex": 1
+    },
+    "g_adsNpC": {
+     "operator": "and",
+     "nodeType": "group",
+     "children": [
+      "c_nYOSZF"
+     ],
+     "siblingIndex": 1
+    },
+    "g_nIzJOa": {
+     "operator": "and",
+     "nodeType": "group",
+     "children": [
+      "c_YTa68w"
+     ],
+     "siblingIndex": 1
+    }
+   }
+  },
+  "firstCustomInput": "name",
+  "description": "",
+  "policy": "first",
+  "version": "0.30",
+  "type": "decisionTable",
+  "dataSetId": "",
+  "settings": {
+   "startAt": "0001-01-01T00:00:00Z",
+   "endAt": "0001-01-01T00:00:00Z",
+   "api": {
+    "isEnabled": true,
+    "isPrivate": true
+   },
+   "isEnabled": true,
+   "cachingInfo": {
+    "Enabled": false,
+    "Duration": {
+     "Value": 0,
+     "Unit": "d"
+    },
+    "CacheKeys": ""
+   },
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  },
+  "isDemo": false,
+  "schemaVersion": "0.1.1"
+ }
+}
